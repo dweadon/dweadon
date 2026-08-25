@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Mark
 
-<!--
-**dweadon/dweadon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI Security enthusiast from Belarus focused on **AI Red Teaming, Cybersecurity, Linux, and Artificial Intelligence**.
 
-Here are some ideas to get you started:
+I build projects, experiment with AI systems, and learn by breaking things and understanding how they work.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Interests
+- AI Security & Red Teaming
+- Cybersecurity
+- Artificial Intelligence
+- Linux & Systems
+- Software Engineering
+
