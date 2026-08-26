@@ -11,3 +11,5 @@ I build projects, experiment with AI systems, and learn by breaking things and u
 - Linux & Systems
 - Software Engineering
 
+## Stats
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=dweadon&show_icons=true&theme=dark)
